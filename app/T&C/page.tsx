@@ -58,6 +58,11 @@ const TermsAndConditions = () => {
             follow our guidelines.
           </p>
         </section>
+        <section>
+          <p className="mt-1">uro or US size markings, but we list and take all orders based on UK sizes only.
+If a shoe arrives with a Euro or US marking, we convert it to the equivalent UK size — that’s why the size mentioned under the shoe might be re-marked or replaced with the converted UK size. also note: in cases of brand changes, there may be slight variations (like a 0.5 size difference) between brands. This is normal and not considered a size error.
+</p>
+        </section>
         <section className="terms-section">
   <h3>AI-Generated Images & Product Representation</h3>
 
